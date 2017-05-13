@@ -45,3 +45,7 @@ Business Case protected spreadsheet password
 Senha do https://app.clicdata.com/login
 lmlubisco@eleitopormim.com.br
 Ll + default + sufi + )!
+
+---------------------------------------------------
+Senha AWS
+Defauls+Sufi+l
