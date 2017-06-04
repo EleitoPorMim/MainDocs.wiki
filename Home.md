@@ -49,3 +49,8 @@ Ll + default + sufi + )!
 ---------------------------------------------------
 Senha AWS
 Defauls+Sufi+l
+
+---------------------------------------------------
+MAILCHIMP
+User: eleitopormim
+senha: #Eleitoporm1n
